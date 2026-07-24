@@ -23,7 +23,6 @@ Franchise icon Ryan Zimmerman after winning the 2019 World Series
 
 I went to first official game at this stadium when it opened in 2008 and saw President George Bush throw out the first pitch.
 
-![[cubs-ticket.pdf]]
 
 ### Exploring the Division
 Visit the home page [National League East Home Page](index.md)
