@@ -1,4 +1,7 @@
+---
 title: National League Central
+date: 2026-07-21
+---
 
 # NL Central Teams
 * [Chicago Cubs](chicago-cubs.md)

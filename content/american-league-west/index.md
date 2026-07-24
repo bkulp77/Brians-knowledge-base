@@ -1,5 +1,7 @@
+---
 title: American League West
-
+date: 2026-07-21
+---
 # AL East Teams
 * [Athletics](athletics.md)
 * [Houston Astros](houston-astros.md)

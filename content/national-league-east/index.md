@@ -1,4 +1,7 @@
+---
 title: National League East
+date: 2026-07-21
+---
 
 # NL East Teams
 * [Atlanta Braves](atlanta-braves.md)
