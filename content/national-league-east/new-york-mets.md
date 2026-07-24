@@ -23,7 +23,7 @@ This quote is engraved in the upper ring of Jackie Robinson Rotunda which serves
 
 I was a big fan of the old Shea Stadium because I grew up watching games on tv from there but the newer Citi Field has a lot of amenities.
 
-![[mets-ticket.pdf]]
+![[mets-ticket.jpg]]
 
 ### Exploring the Division
 Visit the home page [National League East Home Page](index.md)
