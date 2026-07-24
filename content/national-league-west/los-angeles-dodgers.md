@@ -23,7 +23,6 @@ The Dodgers announcer on the dramatic walk-off home run as Kirk Gibson hobbled a
 
 I have been to Dodger stadium many times as a kid, I most recently went during COVID in 2021 with my wife against the Chicago Cubs.
 
-![[cubs-ticket.pdf]]
 
 
 ### Exploring the Division
