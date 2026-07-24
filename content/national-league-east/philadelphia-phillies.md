@@ -23,7 +23,7 @@ This was the most famous quote delivered during the 2008 World Series championsh
 
 I have been to a few games here, when I was stationed in Norfolk, VA i would stop here on my way to New Jersey to visit family.
 
-![[phillies-ticket.pdf]]
+![[phillies-ticket.jpg]]
 
 ### Exploring the Division
 Visit the home page [National League East Home Page](index.md)
