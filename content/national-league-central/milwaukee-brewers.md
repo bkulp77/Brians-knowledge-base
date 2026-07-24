@@ -1,3 +1,8 @@
+---
+title: Milwaukee Brewers - American Family Field
+date: 2026-07-21
+---
+
 # Milwaukee Brewers - American Family Field
 American Family Field, formerly Miller Park is a retractable roof stadium in Milwaukee. It was one of the largest construction projects in Wisconsin history.  The roof can open and close in less than 10 minutes allowing it to be open even if raid is expected later and quickly closed when it arrives.  
 
