@@ -1,5 +1,6 @@
 ---
 title: Major League Baseball Stadiums
+date: 2026-07-20
 ---
 ## Main Categories
 
