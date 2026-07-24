@@ -5,7 +5,7 @@ Citi Field opened in 2009 and has a modern but retro design to emulate Ebbets Fi
 
 This quote is engraved in the upper ring of Jackie Robinson Rotunda which serves as the main entrance to the ballpark.
 
-![[citi-field.jpeg]]
+![[citi-field.jpg]]
 
 ## Design and Features
 * **Green architecture: facility built with eco-friendly elements, permeable pavers, high mast lighting, and dark sky compliant**
