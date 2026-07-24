@@ -22,7 +22,6 @@ The late Padres announcer used this phrase for any spectacular plays, the phrase
 
 I have been to San Diego's Petco Park many times as this is the home to the second largest Navy base in the world.
 
-![[cubs-ticket.pdf]]
 
 
 ### Exploring the Division
