@@ -5,7 +5,7 @@ Nationals Park is an open-air baseball stadium that is home to the Washington Na
 
 Franchise icon Ryan Zimmerman after winning the 2019 World Series
 
-![[nationals-park.jpeg]]
+![[nationals-ballpark.jpeg]]
 
 ## Design and Features
 * **The Racing Presidents: a mid-4th inning tradition that giant headed mascots of former presidents race along the warning track**
