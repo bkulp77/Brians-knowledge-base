@@ -1,3 +1,8 @@
+---
+title: Colorado Rockies - Coors Field
+date: 2026-07-21
+---
+
 # Colorado Rockies - Coors Field
 Coors Field originally opened in 1995 as an open air retro style ballpark.  Its a baseball only facility that has a classic brick architect and due to the high altitude it was been known to give up a lot of home runs and is not considered a pitchers ballpark.
 

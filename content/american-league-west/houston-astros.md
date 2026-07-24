@@ -1,3 +1,8 @@
+---
+title: Houston Astros - Daiken Field
+date: 2026-07-21
+---
+
 # Houston Astros - Daiken Field
 Daikin Park is a retro-modern baseball stadium with a state-of-the-art retractable roof replacing the old Astrodome in 2000. It is located in downtown Houston, Texas and blends modern structural engineering with classic 19th-century railway architecture with incorporating elements of the design of historic Union Station.
 

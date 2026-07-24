@@ -1,3 +1,8 @@
+---
+title: Philadelphia Phillies - Citizens Bank Park
+date: 2026-07-21
+---
+
 # Philadelphia Phillies - Citizens Bank Park
 Citizens Bank Park is an open air baseball stadium that is home to the Philadelphia Phillies that opened in 2004.  It is located in South Philadelphia and has great site lines and the local culinary scence is showcased in the stadiums concessions.
 

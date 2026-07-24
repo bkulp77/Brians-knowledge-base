@@ -1,3 +1,8 @@
+---
+title: New York Mets - Citi Field
+date: 2026-07-21
+---
+
 # New York Mets - Citi Field
 Citi Field opened in 2009 and has a modern but retro design to emulate Ebbets Field.  It has a red brick, limestone and granite facade with arched entry ways. It is located in Queens NY near the site of the old Shea Stadium and the site of the US Tennis Open site.
 

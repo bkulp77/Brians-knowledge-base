@@ -1,3 +1,8 @@
+---
+title: Miami Marlins - LoadDepot Park
+date: 2026-07-21
+---
+
 # Miami Marlins - LoadDepot Park
 LoanDepot Park is Miami Marlins baseball park and is located 2 miles west of Downtown Miami on the site of the old Miami Orange Bowl.  The stadium replaces the former multipurpose Joe Robbie Stadium that they initially shared with the Miami Dolphins and contains the fastest retractable roof in baseball.
 

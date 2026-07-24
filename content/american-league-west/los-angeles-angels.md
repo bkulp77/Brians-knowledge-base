@@ -1,3 +1,8 @@
+---
+title: Los Angeles Angels - Angel Stadium
+date: 2026-07-21
+---
+
 # Los Angeles Angels - Angel Stadium
 Angel Stadium also known as "The Big A" is an open-air baseball stadium that has been the home for the Angels since 1966. It is located in Anaheim, CA and is the 4th oldest ballpark in Major League Baseball. While the stadium is old it has gone through massive renovations that added rocks and waterfalls and converted it to baseball only after the NFL's Rams departure to St Louis.
 

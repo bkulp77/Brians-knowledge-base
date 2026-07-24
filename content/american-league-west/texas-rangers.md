@@ -1,3 +1,8 @@
+---
+title: Texas Rangers - Globe Life Field
+date: 2026-07-21
+---
+
 # Texas Rangers - Globe Life Field
 Globe Life Field is a state-of-the-art baseball stadium that has a massive retractable roof and replaced Choctaw Stadium which was home to the Rangers from 1994 to 2019. The stadium is situated right next to a new entertainment district called Texas Live featuring many bars and restaurants to visit just before going into the stadium.  It is located in Arlington texas and is climate controlled protecting fans and players from the intense Texas heat.
 

@@ -1,3 +1,8 @@
+---
+title: Washington Nationals - Nationals Stadium
+date: 2026-07-21
+---
+
 # Washington Nationals - Nationals Stadium
 Nationals Park is an open-air baseball stadium that is home to the Washington Nationals and opened in 2008. It is located in the Navy Yard neighborhood of Southeast Washington, D.C. and has a modern design that breaks away from the traditional retro-brick stadium that many of the other new stadiums have.
 

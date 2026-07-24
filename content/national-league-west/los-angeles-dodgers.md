@@ -1,3 +1,8 @@
+---
+title: Los Angeles Dodgers - Dodger Stadium
+date: 2026-07-21
+---
+
 # Los Angeles Dodgers - Dodger Stadium
 Dodger Stadium is a mid-century modern design located in the Chavez Ravine hillsides built in 1962 and is the third oldest stadium.  It includes scenic views of the downtown skyline and is the largest baseball only stadium in the world with a capacity of 56,000 fanes.
 

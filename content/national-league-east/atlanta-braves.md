@@ -1,3 +1,8 @@
+---
+title: Atlanta Braves - Truist Field
+date: 2026-07-21
+---
+
 # Atlanta Braves - Truist Field
 Truist Field is a state-of-the-art baseball stadium that is home to the Atlanta Braves.  It is 10 miles north of downtown Atlanta in the Cumberland neighborhood.  It opened in 2017 to replace Turner Field which was home to the Braves for only 20 seasons.
 

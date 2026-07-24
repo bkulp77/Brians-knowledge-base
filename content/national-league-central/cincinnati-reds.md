@@ -1,3 +1,8 @@
+---
+title: Cincinnati Reds - Great American Ballpark
+date: 2026-07-21
+---
+
 # Cincinnati Reds - Great American Ballpark
 Great American Ballpark replaced Riverfront Stadium in Cincinnati.  It is located on the Ohio River in Downtown Cincinnati. The stadium pays tribute to the Red's history with statutes depicting many of the great players in team history throughout the stadium.  This is another stadium that I have yet to go to despite driving through the city on a couple occasions.
 

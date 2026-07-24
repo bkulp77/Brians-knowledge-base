@@ -1,3 +1,8 @@
+---
+title: Arizona Diamondbacks - Chase Field
+date: 2026-07-21
+---
+
 # Arizona Diamondbacks - Chase Field
 Chase Field is located in downtown Phoenix and has a retractable roof that allows for comfortable air conditioned baseball in the hot Arizona desert while still allowing to open up to the outside air on cool spring and fall nights. It originally opened up as Bank One Ballpark in 1998 and was referred to as "The BOB".
 

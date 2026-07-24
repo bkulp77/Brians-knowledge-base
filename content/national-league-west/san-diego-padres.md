@@ -1,3 +1,8 @@
+---
+title: San Diego Padres - Petco Park
+date: 2026-07-21
+---
+
 # San Diego Padres - Petco Park
 Petco Park is an open air baseball stadium located in downtown San Diego.  It has modern architecture that has the historic Western Metal Supply Co building in the left field foul line much like the wharehouse in Camden Yards in Baltimore.  It opened in 2004 and seats 42,000 fans.
 

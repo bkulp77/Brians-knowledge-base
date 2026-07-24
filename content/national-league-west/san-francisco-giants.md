@@ -1,3 +1,8 @@
+---
+title: San Francisco Giants - Oracle Field
+date: 2026-07-21
+---
+
 # San Francisco Giants - Oracle Field
 Oracle Park is a scenic and privately-financed baseball park that is home of the San Francisco Giants.  It opened in 2000 and has views of the San Francisco Bay, McCovey Cove and a giant Coca-Cola bottle slide.
 

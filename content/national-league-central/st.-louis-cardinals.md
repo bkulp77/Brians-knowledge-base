@@ -1,3 +1,8 @@
+---
+title: St. Louis Cardinals - Busch Stadium
+date: 2026-07-21
+---
+
 # St. Louis Cardinals - Busch Stadium
 Busch Stadium opened up for the 2006 season replacing the previous Busch Stadium, this is the third one and offers great views of downtown and the Gateway Arch.  This is one of the few midwest stadiums that I haven't been to yet and is on my list to attend.
 

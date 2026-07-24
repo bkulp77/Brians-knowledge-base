@@ -1,3 +1,8 @@
+---
+title: Chicago Cubs - Wrigley
+date: 2026-07-21
+---
+
 # Chicago Cubs - Wrigley Field
 Wrigley Field was originally called Weeghman Park and was for the Chicago Whales of the Federal League.  It didn't become the home to the Cubs until 1916 and in 1926 it was renamed Wrigley Field.
 

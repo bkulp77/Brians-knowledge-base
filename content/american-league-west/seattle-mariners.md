@@ -1,3 +1,8 @@
+---
+title: Seattle Mariners - T-Mobile Park
+date: 2026-07-21
+---
+
 # Seattle Mariners - T-Mobile Park
 T-Mobile Park is a retro-modern baseball stadium with a retractable roof that replaced the Kingdome in 1999 as the Seattle Mariners home.  It is located in Seattle's SoDo neighborhood just south of downtown.  It is known for it's classic brick architecture and great site lines and revamping the way teams view concessions by having iconic food from the Pacific Northwest available for purchase such as sushi, salmon, clam chowder and other items not normally associated with sports concessions.
 

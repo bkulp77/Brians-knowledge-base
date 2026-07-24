@@ -1,3 +1,8 @@
+---
+title: Pittsburgh Pirates - PNC Ballpark
+date: 2026-07-21
+---
+
 # Pittsburgh Pirates - PNC Ballpark
 PNC Park was opened in 2001 and replaced the old Three Rivers Stadium. The design was to have a timeless ballpark feel but also have modern elements. I have yet to attend this stadium and it's on my list for my next east coast trip.
 
